@@ -8,5 +8,5 @@ Sou economista e mestrando em Economia Aplicada pelo Programa de Pós-Graduaçã
 
 - Acompanhe minha trajetória acadêmica no <a href="https://lattes.cnpq.br/9590906839040976">Currículo Lattes</a> 📄
 - Conecte-se comigo no <a href="[https://www.linkedin.com/in/marcus-vasconcelos-7832aa372/]">LinkedIn</a> 💼
-- Confira minhas publicações e identificadores no <a [https://orcid.org/0009-0008-5987-5481]">ORCID</a> 🎓
+- Confira minhas publicações e identificadores no <a href="[https://orcid.org/0009-0008-5987-5481]">ORCID</a> 🎓
 - Entre em contato por <a href="mailto:marcus.vasconcelos@academico.ufpb.br">E-mail</a> ✉️
